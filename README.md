@@ -1,0 +1,2 @@
+# ECCEX-AI-BOT
+idk
